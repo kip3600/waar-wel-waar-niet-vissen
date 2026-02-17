@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vissen in Nederland – one page met VISpas info</title>
+<style>
+:root{--brand:#0b6efd;--ink:#1f2937;--muted:#6b7280;--bg:#ffffff;--bg-alt:#f7f7fb}
+*{box-sizing:border-box}
+html{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Noto Sans',sans-serif;line-height:1.6;color:var(--ink)}
+body{margin:0;background:var(--bg)}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e7eb;z-index:10}
+nav{max-width:1100px;margin:auto;display:flex;gap:.5rem;align-items:center;padding:.6rem 1rem;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:.4rem .6rem;border-radius:.5rem}
+nav a:hover{background:var(--bg-alt)}
+.hero{background:linear-gradient(120deg,#e8f0ff,#fff);border-bottom:1px solid #e5e7eb}
+.container{max-width:1100px;margin:auto;padding:1.25rem}
+.grid{display:grid;gap:1.25rem}
+@media(min-width:800px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:1rem}
+.button{display:inline-block;background:var(--brand);color:#fff;padding:.55rem 1rem;border-radius:.6rem;text-decoration:none}
+.kicker{color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600;font-size:.8rem}
+h1,h2,h3{line-height:1.25}
+small, .source{font-size:.9rem;color:var(--muted)}
+.note{border-left:4px solid var(--brand);background:#f8fbff;padding:1rem;border-radius:8px}
+.alert{border-left:4px solid #ef4444;background:#fef2f2;padding:1rem;border-radius:8px}
+ul.check{list-style:none;padding-left:0}
+ul.check li{padding-left:1.4rem;position:relative}
+ul.check li:before{content:'✔';position:absolute;left:0;color:#10b981}
+section{scroll-margin-top:70px}
+img{max-width:100%;height:auto;display:block}
+footer{border-top:1px solid #e5e7eb;background:#fff;margin-top:2rem}
+</style>
+
+<header>
+  <nav>
+    <a href="#home"><strong>Vissen in NL</strong></a>
+    <a href="#vispas">VISpas</a>
+    <a href="#waar">Waar mag je vissen</a>
+    <a href="#niet">Waar niet</a>
+    <a href="#regels">Regels</a>
+    <a href="#tools">Tools & Tips</a>
+    <a href="#ijsbeer">IJsbeer</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="container grid grid-2">
+    <div>
+      <p class="kicker">Start hier</p>
+      <h1>Vissen in Nederland: wat mag waar?</h1>
+      <p>Op deze pagina vind je alles over de <strong>VISpas</strong>, <em>waar je mag vissen</em> en <em>waar niet</em> – plus een handige fotosectie. Bewaar deze pagina als één enkel HTML-bestand.</p>
+      <p><a class="button" href="#waar">Check waar je mag vissen →</a></p>
+    </div>
+    <div class="card">
+      <h3>Snel naar</h3>
+      <ul class="check">
+        <li>Wat is de VISpas en welke heb ik nodig?</li>
+        <li>Rood, blauw of lichtblauw water: wat betekent het?</li>
+        <li>Gesloten tijden & minimummaten</li>
+        <li>Nachtvissen en derde hengel</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="container grid grid-3">
+  <div class="card"><h3>VISpas in ’t kort</h3><p>Je vist met 2 hengels en toegestane aassoorten in wateren die in de <em>Lijsten van VISwateren</em> staan. De kaart in de VISplanner is in combinatie met je VISpas <strong>rechtsgeldig</strong>.</p></div>
+  <div class="card"><h3>Waar wel/niet</h3><p>Donkerblauw in de VISplanner = toegestaan met jouw pas en eventuele toestemmingen. Rood = andere vereniging/vergunning nodig. Lichtblauw = visrecht onbekend → niet vissen.</p></div>
+  <div class="card"><h3>Regels</h3><p>Let op gesloten tijden (soorten & aassoorten), minimummaten en eventuele lokale voorwaarden (APV/terreinregels). Zeevissen is meestal zonder VISpas.</p></div>
+</section>
+
+<section id="vispas" class="container">
+  <h1>De VISpas</h1>
+  <div class="grid grid-2">
+    <div class="card">
+      <h3>Soorten passen</h3>
+      <ul>
+        <li>VISpas (volwassenen)</li>
+        <li>JeugdVISpas (t/m 13 jaar op 1 jan)</li>
+        <li>Kleine VISpas (beperkt water/aas/hengel)</li>
+      </ul>
+      <p class="note">Bestellen of gegevens checken? Ga naar <a href="https://www.vispas.nl" target="_blank" rel="noopener">vispas.nl</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Nachtvissen / Derde hengel</h3>
+      <p>De landelijke <em>NachtVIStoestemming</em> en <em>Derde Hengeltoestemming</em> zijn alléén geldig op wateren waar de VISplanner het maantje resp. “3” toont. Check altijd de kaart en bijzondere voorwaarden.</p>
+    </div>
+  </div>
+</section>
+
+<section id="waar" class="container">
+  <h1>Waar mag je vissen?</h1>
+  <ol>
+    <li>Open de <a href="https://www.visplanner.nl/" target="_blank" rel="noopener">VISplanner-kaart</a> en log in met je MijnSportvisserij-account.</li>
+    <li>Let op de <strong>kleuren</strong>:
+      <ul>
+        <li><strong>Donkerblauw</strong>: toegestaan met jouw (Kleine) VISpas + evt. toestemmingen.</li>
+        <li><strong>Rood</strong>: andere vereniging/vergunning nodig (klik door voor info).</li>
+        <li><strong>Lichtblauw</strong>: visrecht onbekend → niet vissen.</li>
+      </ul>
+    </li>
+    <li>Kijk bij elk water naar <em>Bijzondere voorwaarden</em> (bijv. geen nachtvissen, geen bellyboat, gesloten zones).</li>
+  </ol>
+  <div class="note">Let op: visrecht is geen <em>looprecht</em>. Donkerblauw betekent niet automatisch oevertoegang. Respecteer terrein- en natuurregels.</div>
+</section>
+
+<section id="niet" class="container">
+  <h1>Waar mag je <em>niet</em> vissen?</h1>
+  <ul>
+    <li>Wateren die in de VISplanner <strong>rood</strong> of <strong>lichtblauw</strong> kleuren (tenzij je de juiste extra vergunning hebt).</li>
+    <li>Privéterrein of afgezette natuurgebieden zonder toegang/looprecht.</li>
+    <li>Zones met lokale verboden (APV), havens of beschermde gebieden met eigen regels.</li>
+    <li>Tijdens gesloten periodes of met verboden aas (zie <a href="#regels">regels</a>).</li>
+  </ul>
+  <p class="alert">Boetes voorkomen: draag altijd je VISpas (en toestemmingen) bij je en toon desgevraagd ook de VISplanner-kaart van het betreffende water.</p>
+</section>
+
+<section id="regels" class="container">
+  <h1>Belangrijke regels (beknopt)</h1>
+  <h2>Gesloten tijden</h2>
+  <ul>
+    <li><strong>Snoek</strong>: 1 maart t/m laatste zaterdag van mei (direct terugzetten).</li>
+    <li><strong>Snoekbaars & baars</strong>: 1 april t/m laatste zaterdag van mei (direct terugzetten).</li>
+    <li><strong>Beekforel</strong>: 1 okt t/m 31 mrt (direct terugzetten).</li>
+  </ul>
+  <p>Bovendien geldt van <strong>1 april t/m laatste zaterdag mei</strong> een gesloten tijd voor <em>kunstaas, stukje/dode vis en slachtproducten</em> (met uitzonderingen, zoals kleine kunstvliegen).</p>
+  <h2>Minimummaten & bescherming</h2>
+  <ul>
+    <li>Ondermaatse vis direct en levend terugzetten.</li>
+    <li>Sterk beschermde soorten (o.a. zalm/zeeforel/steur) altijd direct terugzetten.</li>
+  </ul>
+  <h2>Overig</h2>
+  <ul>
+    <li><strong>Nachtvissen</strong> en <strong>derde hengel</strong>: alleen waar de VISplanner dit aangeeft en met geldige toestemmingen.</li>
+    <li><strong>Zeevissen</strong>: op Noordzee/Waddenzee e.d. doorgaans zonder VISpas; Grevelingen/Veerse Meer vereisen wél een VISpas.</li>
+  </ul>
+</section>
+
+<section id="tools" class="container">
+  <h1>Tools & Tips</h1>
+  <div class="grid grid-2">
+    <div class="card"><h3>VISplanner</h3><p>De officiële kaart om te zien waar je mag vissen. Log in en bekijk wateren, voorwaarden en voorzieningen.</p><p><a class="button" href="https://www.visplanner.nl/" target="_blank" rel="noopener">Open VISplanner</a></p></div>
+    <div class="card"><h3>Regelcheck</h3><p>Lees de visserijwet- en regels, gesloten tijden en minimummaten.</p><p><a class="button" href="https://www.sportvisserijnederland.nl/vispas/visserijwet-en-regels/" target="_blank" rel="noopener">Naar regels</a></p></div>
+  </div>
+</section>
+
+<section id="ijsbeer" class="container">
+  <h1>IJsbeer (voorbeeldfoto)</h1>
+  <div class="card" style="padding:0;overflow:hidden">
+    <!-- Ingebedde afbeelding (data URI) -->
+    <img src="data:image/png;base64,{{B64_IMAGE_PLACEHOLDER}}" alt="IJsbeer op het ijs" style="width:100%;aspect-ratio:16/9;object-fit:cover">
+    <div style="padding:1rem"><p class="source">Foto toegevoegd voor demo-doeleinden. Vermeld altijd bron/licentie als je publiceert.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="source">Bronnen: VISplanner, Sportvisserij Nederland, Rijksoverheid, Sportvisunie. Raadpleeg altijd de VISplanner voor de meest actuele kaart.</p>
+    <p>© 2026 Vissen in NL • Educatieve, niet-officiële one-page</p>
+  </div>
+</footer>
+</html>
